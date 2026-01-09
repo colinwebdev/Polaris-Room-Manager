@@ -1,0 +1,37 @@
+{
+    "devDB": "C:\\Users\\cmachajewski\\Desktop\\Projects\\RoomLabels-Electron\\dev.db",
+    "liveDB": "\\\\APOLLO\\Company\\Corporate\\Marketing\\Room Labels\\data\\labelManager.db",
+    "homeDir": "\\\\APOLLO\\Company\\Corporate\\Marketing\\Room Labels",
+    "baseDir": "\\\\APOLLO\\Company\\Corporate",
+    "dataDir": "\\\\APOLLO\\Company\\Corporate\\Marketing\\Room Labels\\data",
+    "templateDir": "\\\\APOLLO\\Company\\Corporate\\Marketing\\Room Labels\\Templates",
+    "tempDir": "\\\\APOLLO\\Company\\Corporate\\Marketing\\Room Labels\\temp",
+    "imgDir": "\\\\APOLLO\\Company\\Corporate\\Marketing\\Room Labels\\ImagesToAdd",
+    "exportDir": "\\\\APOLLO\\Company\\Corporate\\Marketing\\Room Labels\\Exports",
+    "itDB": "\\\\APOLLO\\Company\\Corporate\\IT\\Manager\\itManager.db",
+    "scriptDir": "\\\\APOLLO\\Company\\Corporate\\Marketing\\Room Labels\\scripts",
+    "templates": {
+        "Corp": {
+            "room": "corpRoom.png",
+            "person": "corpPerson.png"
+        },
+        "PTS": {
+            "room": "ptsRoom.png",
+            "person": "ptsPerson.png"
+        },
+        "EL": {
+            "room": "elRoom.png",
+            "person": "elPerson.png"
+        },
+        "ES": {
+            "room": "esRoom.png",
+            "person": "esPerson.png"
+        }
+    },
+    "colors": {
+        "Corp": { "main": [44, 89, 167], "second": [240, 101, 33] },
+        "EL": { "main": [44, 89, 167], "second": [44, 89, 167] },
+        "ES": { "main": [240, 101, 33], "second": [240, 101, 33] },
+        "PTS": { "main": [240, 101, 33], "second": [240, 101, 33] }
+    }
+}
